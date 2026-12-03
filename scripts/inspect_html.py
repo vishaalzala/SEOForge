@@ -15,11 +15,11 @@ class Inventory(HTMLParser):
         a = dict(attrs)
         if tag == 'title' or tag in {'h1','h2','h3','h4','h5','h6'}:
             self.capture, self.buffer = tag, []
-        if tag == 'script' and a.get('type','').lower().split(';')[0].strip() == 'application/ld+json':
+        if tag == 'script' and (a.get('type') or '').lower().split(';')[0].strip() == 'application/ld+json':
             self.capture, self.buffer = 'json_ld', []
         if tag == 'meta':
             self.result['meta'].append(a)
-        if tag == 'link' and 'canonical' in a.get('rel','').lower().split():
+        if tag == 'link' and 'canonical' in (a.get('rel') or '').lower().split():
             self.result['canonicals'].append(a.get('href'))
         if tag == 'a' and 'href' in a:
             self.result['links'].append(a['href'])

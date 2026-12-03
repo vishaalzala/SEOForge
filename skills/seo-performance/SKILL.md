@@ -29,3 +29,7 @@ Measure mobile and desktop separately when possible. Inspect viewport, tap targe
 ## Output
 
 State the scope and evidence limits. For every finding provide: affected URL/file, observation, source/date, impact, confidence, priority, recommended fix and verification. Distinguish confirmed, suspected, passed and not-checked results. Use the bundled `../../assets/finding.schema.json` shape for JSON handoff and `../../assets/report-template.md` for reports.
+
+## Optional intelligence tools (v0.3.0)
+
+Use the offline performance observation analyzer in `../../scripts/seo_observations.py`; field p75 thresholds and lab diagnostics remain distinct. External browser/CrUX/PageSpeed evidence requires actual tools.

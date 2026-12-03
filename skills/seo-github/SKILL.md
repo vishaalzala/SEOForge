@@ -25,3 +25,7 @@ description: "Use when the user needs implementing SEO fixes in a source reposit
 ## Output
 
 State the scope and evidence limits. For every finding provide: affected URL/file, observation, source/date, impact, confidence, priority, recommended fix and verification. Distinguish confirmed, suspected, passed and not-checked results. Use the bundled `../../assets/finding.schema.json` shape for JSON handoff and `../../assets/report-template.md` for reports.
+
+## Optional intelligence tools (v0.3.0)
+
+Use seo-engineering-handoff and seo-regression-testing for structured evidence and declared before/after checks. If DevFlowForge is available, use its architecture and release gates. No auto-merge or deployment.

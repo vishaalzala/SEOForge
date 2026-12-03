@@ -1,0 +1,3 @@
+interface:
+  display_name: "SEO Regression Testing"
+  short_description: "Compare baseline and candidate SEO evidence"

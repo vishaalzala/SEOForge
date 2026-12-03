@@ -23,3 +23,7 @@ description: "Use for Search Console exports or authorised property data, indexi
 ## Output
 
 State the scope and evidence limits. For every finding provide: affected URL/file, observation, source/date, impact, confidence, priority, recommended fix and verification. Distinguish confirmed, suspected, passed and not-checked results. Use the bundled `../../assets/finding.schema.json` shape for JSON handoff and `../../assets/report-template.md` for reports.
+
+## Optional intelligence tools (v0.3.0)
+
+Optional read-only Google report adapter and query/page keyword analysis: see `../../docs/INTELLIGENCE.md`. One bounded report page; no live OAuth setup or URL Inspection bundled. Never equate returned rows with property totals.

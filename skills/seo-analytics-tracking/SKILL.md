@@ -23,3 +23,7 @@ description: "Use for auditing GA4 or other website analytics setup and organic 
 ## Output
 
 State the scope and evidence limits. For every finding provide: affected URL/file, observation, source/date, impact, confidence, priority, recommended fix and verification. Distinguish confirmed, suspected, passed and not-checked results. Use the bundled `../../assets/finding.schema.json` shape for JSON handoff and `../../assets/report-template.md` for reports.
+
+## Optional intelligence tools (v0.3.0)
+
+Use the optional read-only GA4 report adapter and offline analytics analyzer in `../../docs/INTELLIGENCE.md`. Preserve property, date range, dimensions and channel; key events are not proof of completed conversions.

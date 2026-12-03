@@ -1,0 +1,3 @@
+interface:
+  display_name: "Internal Link Intelligence"
+  short_description: "Analyze observed links and orphan candidates"
