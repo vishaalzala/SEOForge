@@ -2,6 +2,8 @@
 
 ## 0.3.0
 
+- Correct draft installation packaging: add synchronized legacy compatibility manifest, reject nested ZIPs and document GitHub artifact extraction.
+
 - Preserve all 32 existing skill entrypoints; add five focused specialists (37 total).
 - Add bounded authorized source-HTML crawling, observed link graph, keyword analysis, explicit regression gate, private report runner and engineering handoff.
 - Add optional read-only Search Console/GA4 single-report adapters and offline AI/local/performance/analytics evidence checks.

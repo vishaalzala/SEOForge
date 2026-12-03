@@ -99,7 +99,7 @@ The [`seo` router](skills/seo/SKILL.md) selects a workflow when the request is b
 
 ### ChatGPT
 
-Where your account supports custom plugin archive import, build the skills-only package with `python scripts/package.py` and import the generated `dist/seoforge-0.3.0-plugin.zip`. The GitHub repository itself does not automatically install or update a ChatGPT plugin. Connect Search Console, analytics, GitHub or crawling tools separately if the workflow needs them.
+Where your account supports custom plugin archive import, build the skills-only package with `python scripts/package.py` and import the generated `dist/seoforge-0.3.0-plugin.zip`. **GitHub Actions downloads:** extract the downloaded artifact ZIP once. Upload only the inner `seoforge-0.3.0-plugin.zip` file, not the outer artifact wrapper. The installer has both `plugin.json` and `.codex-plugin/plugin.json` plus `skills/` at its archive root. Do not extract and rezip it. The GitHub repository itself does not automatically install or update a ChatGPT plugin. Connect Search Console, analytics, GitHub or crawling tools separately if the workflow needs them.
 
 ### Other skills-aware assistants
 

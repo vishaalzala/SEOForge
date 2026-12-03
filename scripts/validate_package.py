@@ -14,6 +14,11 @@ def validate(root=ROOT):
     interface=manifest['extensions']['com.openai']['interface']
     assert 0<len(interface['shortDescription'])<=30
     assert isinstance(interface['capabilities'],list) and all(isinstance(x,str) for x in interface['capabilities'])
+    compatibility=json.loads((root/'.codex-plugin/plugin.json').read_text(encoding='utf8'))
+    for key in ('name','version','description','license','keywords'):
+        assert compatibility[key]==manifest[key],f'Compatibility manifest mismatch: {key}'
+    assert compatibility['interface']==interface,'Compatibility interface mismatch'
+    assert compatibility['skills']=='./skills'
     files=list((root/'skills').glob('*/SKILL.md'))
     assert len(files)==EXPECTED,(len(files),EXPECTED)
     names=set()

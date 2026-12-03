@@ -20,7 +20,7 @@ jobs:
         run: python scripts/package.py
       - uses: actions/upload-artifact@v4
         with:
-          name: seoforge-0.3.0-plugin
+          name: seoforge-0.3.0-EXTRACT-FIRST
           path: dist/seoforge-0.3.0-plugin.zip
           if-no-files-found: error
           retention-days: 30
