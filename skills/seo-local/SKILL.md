@@ -25,3 +25,7 @@ description: "Use when the user needs local search, service-area pages, business
 ## Output
 
 State the scope and evidence limits. For every finding provide: affected URL/file, observation, source/date, impact, confidence, priority, recommended fix and verification. Distinguish confirmed, suspected, passed and not-checked results. Use the bundled `../../assets/finding.schema.json` shape for JSON handoff and `../../assets/report-template.md` for reports.
+
+## Optional intelligence tools (v0.3.0)
+
+Use supplied approved business facts and dated listing observations with the local consistency analyzer in `../../scripts/seo_observations.py`. Exact string comparisons are review candidates, not verified map rankings; no live Business Profile mutation.

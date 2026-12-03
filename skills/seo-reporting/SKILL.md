@@ -25,3 +25,7 @@ description: "Use when the user needs client SEO reports, audit exports or actio
 ## Output
 
 State the scope and evidence limits. For every finding provide: affected URL/file, observation, source/date, impact, confidence, priority, recommended fix and verification. Distinguish confirmed, suspected, passed and not-checked results. Use the bundled `../../assets/finding.schema.json` shape for JSON handoff and `../../assets/report-template.md` for reports.
+
+## Optional intelligence tools (v0.3.0)
+
+Use seo-change-monitoring for a private offline baseline comparison and client review report. No scheduling or email is active by default. See `../../docs/INTELLIGENCE.md`.

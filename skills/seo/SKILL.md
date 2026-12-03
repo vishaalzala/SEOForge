@@ -40,4 +40,12 @@ Identify the requested outcome from the user's prompt and available evidence. If
 - `seo-news-discover`: Use for news, publishing, Google Discover or fast-changing editorial sites.
 - `seo-bing`: Use for Bing Webmaster Tools exports, Bing indexing or IndexNow planning.
 
+- `seo-crawl-intelligence`: Bounded public website and sitemap audits.
+- `seo-internal-link-intelligence`: Analyze observed links and orphan candidates.
+- `seo-regression-testing`: Compare baseline and candidate SEO evidence.
+- `seo-change-monitoring`: Prepare private historical review reports.
+- `seo-engineering-handoff`: Coordinate SEO fixes with engineering evidence.
+
+For technical audit evidence, select crawl then link intelligence as applicable; for code changes use the engineering handoff and regression testing. Select monitoring only for historical review or explicit scheduling proposals. Optional scripts and input limits are documented in `../../docs/INTELLIGENCE.md`.
+
 Use the specialised skill's evidence rules. Do not claim that unavailable connectors, browsers or APIs exist. If live access is missing, work from uploaded HTML, crawl exports, analytics files or repository source and state the limits. No mandatory external service or subagent runtime is required. The package does not install services or run background tasks.

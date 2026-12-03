@@ -10,9 +10,9 @@
 
 </div>
 
-SEOForge is an open-source collection of **32 independently written skills** for SEO analysis, planning and implementation in compatible AI assistants. It covers crawl and indexing issues, content, Search Console interpretation, analytics, local and e-commerce SEO, migrations, AI search, and verifiable source-code fixes. It is created by **Vishaal Zala**.
+SEOForge is an open-source collection of **37 independently written skills** for SEO analysis, planning and implementation in compatible AI assistants. It covers crawl and indexing issues, content, Search Console interpretation, analytics, local and e-commerce SEO, migrations, AI search, and verifiable source-code fixes. It is created by **Vishaal Zala**.
 
-**Version 0.2.0 · 31 specialist workflows + 1 router · MIT License**
+**Version 0.3.0 · 36 specialist workflows + 1 router · MIT License**
 
 ## See the workflow
 
@@ -74,6 +74,12 @@ A useful audit names the pages examined, shows its sources, distinguishes confir
 | [`seo-technical`](skills/seo-technical/SKILL.md) | crawlability, indexing, redirects, canonicals or JavaScript SEO problems |
 | [`seo-traffic-diagnosis`](skills/seo-traffic-diagnosis/SKILL.md) | unexplained SEO traffic drops, ranking declines or algorithm-update concerns |
 
+| [`seo-crawl-intelligence`](skills/seo-crawl-intelligence/SKILL.md) | Bounded public website and sitemap audits |
+| [`seo-internal-link-intelligence`](skills/seo-internal-link-intelligence/SKILL.md) | Analyze observed links and orphan candidates |
+| [`seo-regression-testing`](skills/seo-regression-testing/SKILL.md) | Compare baseline and candidate SEO evidence |
+| [`seo-change-monitoring`](skills/seo-change-monitoring/SKILL.md) | Prepare private historical review reports |
+| [`seo-engineering-handoff`](skills/seo-engineering-handoff/SKILL.md) | Coordinate SEO fixes with engineering evidence |
+
 The [`seo` router](skills/seo/SKILL.md) selects a workflow when the request is broad. Skills include limits on access and evidence, plus a common output format. Browse the [report template](assets/report-template.md) and [finding schema](assets/finding.schema.json).
 
 ## How it works
@@ -93,7 +99,7 @@ The [`seo` router](skills/seo/SKILL.md) selects a workflow when the request is b
 
 ### ChatGPT
 
-Where your account supports custom plugin archive import, build the skills-only package with `python scripts/package.py` and import the generated `dist/seoforge-0.2.0-plugin.zip`. The GitHub repository itself does not automatically install or update a ChatGPT plugin. Connect Search Console, analytics, GitHub or crawling tools separately if the workflow needs them.
+Where your account supports custom plugin archive import, build the skills-only package with `python scripts/package.py` and import the generated `dist/seoforge-0.3.0-plugin.zip`. **GitHub Actions downloads:** extract the downloaded artifact ZIP once. Upload only the inner `seoforge-0.3.0-plugin.zip` file, not the outer artifact wrapper. The installer has both `plugin.json` and `.codex-plugin/plugin.json` plus `skills/` at its archive root. Do not extract and rezip it. The GitHub repository itself does not automatically install or update a ChatGPT plugin. Connect Search Console, analytics, GitHub or crawling tools separately if the workflow needs them.
 
 ### Other skills-aware assistants
 
@@ -116,7 +122,7 @@ This utility inventories titles, headings, metadata, canonical links, images, li
 
 ## Data and integrations
 
-SEOForge is a skills-only package. Live Search Console, GA4, Bing, keyword and backlink data require an authorised connection or a supplied export; browser rendering and GitHub writes need corresponding tools. No API keys, crawler service, ranking database or scheduler are bundled. A request for live metrics with no source is answered with a data gap and useful next steps.
+SEOForge includes optional local Python tools; see [SEO intelligence usage](docs/INTELLIGENCE.md). They support bounded HTTP/source-HTML crawling, link and keyword analysis, single-page read-only Google Search Console/GA4 reports, offline AI/local/performance observations, regression comparison and private report generation. Live account authentication, rendered browsers, complete Google indexing evidence, ranking/backlink data, and scheduled jobs require separately authorized tools or exports. No service credentials, subscriptions or active scheduler are bundled.
 
 The skills do not promise rankings, traffic, rich results or AI citations. They verify current search rules against official sources and label exploratory AI search practices separately.
 
@@ -132,7 +138,7 @@ python -m unittest discover -s tests
 python scripts/package.py
 ```
 
-The automated checks cover the manifest, skill structure, archive and offline HTML helper. [Evaluation scenarios](docs/EVALUATION.md) cover expected agent behaviour; they are scenarios to run, not claims of completed live audits. CI produces a skills-only archive. See the [v0.2 implementation plan](docs/ROADMAP.md).
+The automated checks cover the manifest, skill catalog, archive, HTML helper, local HTTP fixture, offline evidence comparisons, and mocked Google API requests. [Evaluation scenarios](docs/EVALUATION.md) cover expected agent behaviour; they are scenarios to run, not claims of completed live audits. CI packages the complete plugin after tests. See the [implementation roadmap](docs/ROADMAP.md).
 
 ## Author and licence
 

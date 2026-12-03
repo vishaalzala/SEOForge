@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "seoforge",
-  "version": "0.2.0",
-  "description": "Evidence-based SEO audits, content planning and implementation workflows.",
+  "version": "0.3.0",
+  "description": "37 SEO workflows with bounded crawling, Google report adapters, evidence analysis and regression checks.",
   "license": "MIT",
   "keywords": [
     "seo",
@@ -15,8 +15,8 @@
     "com.openai": {
       "interface": {
         "displayName": "SEOForge",
-        "shortDescription": "SEO audits and practical fixes",
-        "longDescription": "Skills for evidence-based audits, Search Console and analytics interpretation, technical SEO, content, site architecture and source-code fixes. Available tools and supplied data determine checks.",
+        "shortDescription": "37 SEO audit and fix skills",
+        "longDescription": "Evidence-based SEO audits, optional scoped crawling, Google reporting adapters, link and keyword analysis, regression comparison, local and AI search observations, private reporting, and DevFlowForge engineering handoff. Live integrations require authorized access.",
         "capabilities": [],
         "defaultPrompt": "Audit my website for SEO and give me a prioritised action plan with evidence."
       }

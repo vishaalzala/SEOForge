@@ -29,3 +29,7 @@ Compare raw HTML with rendered DOM for essential content, links, canonical and s
 ## Output
 
 State the scope and evidence limits. For every finding provide: affected URL/file, observation, source/date, impact, confidence, priority, recommended fix and verification. Distinguish confirmed, suspected, passed and not-checked results. Use the bundled `../../assets/finding.schema.json` shape for JSON handoff and `../../assets/report-template.md` for reports.
+
+## Optional intelligence tools (v0.3.0)
+
+Use seo-crawl-intelligence for recorded HTTP and source HTML evidence, and seo-regression-testing before release. Rendered output, indexing and unsupported robots rules remain separate checks.

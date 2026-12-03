@@ -29,3 +29,7 @@ Check consistent organisation, product and author identity in visible content an
 ## Output
 
 State the scope and evidence limits. For every finding provide: affected URL/file, observation, source/date, impact, confidence, priority, recommended fix and verification. Distinguish confirmed, suspected, passed and not-checked results. Use the bundled `../../assets/finding.schema.json` shape for JSON handoff and `../../assets/report-template.md` for reports.
+
+## Optional intelligence tools (v0.3.0)
+
+Use the offline observation analyzer in `../../scripts/seo_observations.py` only on observed engine/query/date/source data. Cite actual evidence for positive citations. No additional AI markup or ranking guarantee inferred; check official provider guidance and feature availability.

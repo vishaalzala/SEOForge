@@ -25,3 +25,7 @@ description: "Use when the user needs full website audits, prioritised SEO findi
 ## Output
 
 State the scope and evidence limits. For every finding provide: affected URL/file, observation, source/date, impact, confidence, priority, recommended fix and verification. Distinguish confirmed, suspected, passed and not-checked results. Use the bundled `../../assets/finding.schema.json` shape for JSON handoff and `../../assets/report-template.md` for reports.
+
+## Optional intelligence tools (v0.3.0)
+
+Use seo-crawl-intelligence for bounded source-HTML evidence and seo-internal-link-intelligence for observed graph findings. Never equate visited pages with indexed or completely tested pages.

@@ -1,0 +1,21 @@
+{
+  "name": "seoforge",
+  "version": "0.3.0",
+  "description": "37 SEO workflows with bounded crawling, Google report adapters, evidence analysis and regression checks.",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "technical-seo",
+    "content",
+    "structured-data",
+    "local-seo"
+  ],
+  "skills": "./skills",
+  "interface": {
+    "displayName": "SEOForge",
+    "shortDescription": "37 SEO audit and fix skills",
+    "longDescription": "Evidence-based SEO audits, optional scoped crawling, Google reporting adapters, link and keyword analysis, regression comparison, local and AI search observations, private reporting, and DevFlowForge engineering handoff. Live integrations require authorized access.",
+    "capabilities": [],
+    "defaultPrompt": "Audit my website for SEO and give me a prioritised action plan with evidence."
+  }
+}
